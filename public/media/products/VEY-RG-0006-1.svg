@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img">
+<defs><radialGradient id="bg18001" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#3a3c36"/><stop offset="0.6" stop-color="#272924"/><stop offset="1" stop-color="#181916"/></radialGradient><linearGradient id="m18000" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2a2"/><stop offset="0.35" stop-color="#d4af37"/><stop offset="0.6" stop-color="#f6e2a2"/><stop offset="1" stop-color="#8a6a1c"/></linearGradient><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="23.04"/></filter></defs>
+<rect width="800" height="1000" fill="url(#bg18001)"/>
+<ellipse cx="400" cy="771.36" rx="246.40000000000003" ry="29.568" fill="#000" opacity="0.5" filter="url(#blur)"/><path d="M176 640.8 A224 79.36 0 0 1 624 640.8" fill="none" stroke="#8a6a1c" stroke-width="30.72"/><path d="M176 640.8 A224 79.36 0 0 0 624 640.8" fill="none" stroke="url(#m18000)" stroke-width="30.72"/><rect x="297.6" y="471.8399999999999" width="204.8" height="140.8" rx="38.4" fill="url(#m18000)"/><g transform="rotate(90 400 542.2399999999999)"><defs><radialGradient id="g18000" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#e4acbb"/><stop offset="0.45" stop-color="#b3123d"/><stop offset="1" stop-color="#480718"/></radialGradient><clipPath id="g18000c"><ellipse cx="400" cy="542.2399999999999" rx="41.9" ry="53.8"/></clipPath></defs>
+<ellipse cx="400" cy="542.2399999999999" rx="41.9" ry="53.8" fill="url(#g18000)"/>
+<g clip-path="url(#g18000c)" style="mix-blend-mode:screen"></g>
+<ellipse cx="388.2" cy="519.7" rx="15.1" ry="7.5" fill="#fff" opacity="0.55" transform="rotate(-30 400 542.2399999999999)"/>
+<ellipse cx="400" cy="542.2399999999999" rx="41.9" ry="53.8" fill="none" stroke="#360512" stroke-opacity="0.5" stroke-width="1.1"/></g>
+</svg>

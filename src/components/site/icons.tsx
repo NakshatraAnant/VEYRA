@@ -1,0 +1,14 @@
+const base = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.3, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+export const SearchIcon = () => <svg {...base}><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>;
+export const UserIcon = () => <svg {...base}><circle cx="12" cy="8" r="4" /><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" /></svg>;
+export const HeartIcon = ({ filled }: { filled?: boolean }) => <svg {...base} fill={filled ? "currentColor" : "none"}><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" /></svg>;
+export const BagIcon = () => <svg {...base}><path d="M5 8h14l-1 13H6L5 8z" /><path d="M9 8V6a3 3 0 016 0v2" /></svg>;
+export const MenuIcon = () => <svg {...base}><path d="M3 7h18M3 12h18M3 17h12" /></svg>;
+export const CloseIcon = () => <svg {...base}><path d="M6 6l12 12M18 6L6 18" /></svg>;
+export const ChevronIcon = ({ className }: { className?: string }) => <svg {...base} width={14} height={14} className={className}><path d="M6 9l6 6 6-6" /></svg>;
+export const ShieldIcon = () => <svg {...base}><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" /><path d="M9 12l2 2 4-4" /></svg>;
+export const TruckIcon = () => <svg {...base}><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7" /><circle cx="7" cy="17" r="1.6" /><circle cx="17" cy="17" r="1.6" /></svg>;
+export const ReturnIcon = () => <svg {...base}><path d="M4 9h11a5 5 0 010 10H8" /><path d="M8 5L4 9l4 4" /></svg>;
+export const ChatIcon = () => <svg {...base}><path d="M4 5h16v11H8l-4 4V5z" /></svg>;
+export const CalendarIcon = () => <svg {...base}><rect x="3.5" y="5" width="17" height="15" /><path d="M3.5 10h17M8 3v4M16 3v4" /></svg>;
+export const GemIcon = () => <svg {...base}><path d="M12 3l9 6-9 12L3 9l9-6zM3 9h18M8 9l4 12 4-12" /></svg>;
